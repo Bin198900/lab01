@@ -6,6 +6,6 @@ public class HelloWorld {
 
     @GetMapping("/hello")
     public String HelloWord(){
-        return "Hello World123";
+        return "Hello World hihi";
     }
 }
